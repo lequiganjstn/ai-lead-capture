@@ -35,7 +35,8 @@ n8n (self-hosted Community edition), Google Gemini API, Google Sheets API, Gmail
 ![Workflow](screenshots/workflow.png)
 ![Form](screenshots/form.png)
 ![Lead sheet](screenshots/sheet.png)
-![Customer email](screenshots/email.png)
+![Customer email](screenshots/inquiry-email.png)
+![Owner email](screenshots/lead-email.png)
 
 ## Setup
 
